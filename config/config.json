@@ -1,0 +1,17 @@
+{
+  "username": "YOUR_GITHUB_USERNAME",
+  "wakatimeUsername": "YOUR_WAKATIME_USERNAME",
+  "portfolioUrl": "https://your-portfolio.com",
+  "learning": [
+    { "name": "Docker & Containerization", "progress": 85 },
+    { "name": "Kubernetes & Cloud Native", "progress": 60 },
+    { "name": "System Design & Microservices", "progress": 75 },
+    { "name": "LLMs & AI Agent Integration", "progress": 70 }
+  ],
+  "aiTools": [
+    { "name": "GPT-5 / OpenAI", "usage": "40%", "badgeColor": "412991" },
+    { "name": "Claude Opus / 3.5 Sonnet", "usage": "35%", "badgeColor": "D97757" },
+    { "name": "Gemini 1.5 Pro", "usage": "15%", "badgeColor": "4285F4" },
+    { "name": "Cursor / Copilot", "usage": "10%", "badgeColor": "000000" }
+  ]
+}

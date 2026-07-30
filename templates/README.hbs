@@ -1,0 +1,84 @@
+<div align="center">
+  <h1>Hi, I'm Vardan 👋</h1>
+  <h3>Backend Engineer • AI Applications • Cloud Native</h3>
+  <p>Building scalable, cloud-native software and AI-integrated platforms.</p>
+
+  <p>
+    <a href="{{portfolioUrl}}">
+      <img src="https://img.shields.io/badge/Portfolio-Live-00C853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://github.com/{{username}}">
+      <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    </a>
+  </p>
+</div>
+
+---
+
+### 🛠 Tech Stack
+
+```text
+Languages : TypeScript, JavaScript, C++, SQL, HTML/CSS
+Frontend  : React.js, Next.js, Tailwind CSS
+Backend   : Node.js, Express.js, RESTful APIs, Microservices
+Database  : MongoDB, PostgreSQL, Redis
+Cloud/Dev : Docker, AWS, Git, CI/CD Pipelines
+AI & ML   : Prompt Engineering, LLM APIs, OCR Integration
+
+```
+
+---
+
+### 📊 Engineering Analytics
+
+| Metric | Value |
+| --- | --- |
+| **Total Repos Starred Earned** | `{{github.stars}} ⭐` |
+| **Contributions This Year** | `{{github.commitsThisYear}} commits` |
+| **Merged Pull Requests** | `{{github.prsMerged}} PRs` |
+| **Weekly Coding Time** | `{{wakatime.weeklyHours}}` |
+
+#### **Top Languages (Last 7 Days)**
+
+{{#each wakatime.topLanguages}}
+
+* **{{name}}**: `{{percent}}%`
+{{/each}}
+
+---
+
+### 🐍 Contribution Activity
+
+---
+
+### 🤖 AI Coding Stack & Usage Breakdown
+
+Rather than relying on a single assistant, I leverage multiple models tailored to design, refactoring, and generation tasks:
+
+{{#each aiTools}}
+
+* **{{name}}** — `{{usage}}`
+{{/each}}
+
+---
+
+### 📚 Continuous Learning Dashboard
+
+```text
+{{#each learning}}
+{{name}}
+[{{progressBar progress}}] {{progress}}%
+
+{{/each}}
+
+```
+
+---
+
+### 🌐 System & Portfolio Status
+
+| Service | Status | Endpoint |
+| --- | --- | --- |
+| **Portfolio Frontend** | {{#if portfolioStatus.online}}🟢 Operational (HTTP {{portfolioStatus.statusCode}}){{else}}🔴 Offline{{/if}} | `{{portfolioUrl}}` |
+| **GitHub Automated Cron** | 🟢 Active | `08:00 UTC Daily` |
+
