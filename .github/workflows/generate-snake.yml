@@ -21,7 +21,7 @@ jobs:
 
       - name: Push Snake SVG
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "Vardxn"
+          git config --global user.email "YOUR_GITHUB_EMAIL@gmail.com" # ⚠️ IMPORTANT: Change this to your actual GitHub email so it counts toward your streak!
           git add assets/github-snake.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore(auto): update contribution snake animation [skip ci]" && git push)
