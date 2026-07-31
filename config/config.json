@@ -1,6 +1,7 @@
 {
   "username": "Vardxn",
-  "wakatimeUsername": "YOUR_WAKATIME_USERNAME",
+  "wakatimeUsername": "Vardxn",
+  "monkeytypeUsername": "Vardxn",
   "portfolioUrl": "https://your-portfolio.com",
   "learning": [
     { "name": "Docker & Containerization", "progress": 85 },

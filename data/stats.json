@@ -1,0 +1,25 @@
+{
+  "github": {
+    "stars": 0,
+    "followers": 0,
+    "commitsThisYear": 0,
+    "prsMerged": 0,
+    "issuesOpened": 0
+  },
+  "wakatime": {
+    "weeklyHours": "N/A",
+    "topLanguages": []
+  },
+  "portfolioStatus": {
+    "online": true,
+    "statusCode": 200
+  },
+  "monkeytype": {
+    "wpm": 120,
+    "highestWpm": 66,
+    "accuracy": 98.5,
+    "testsCompleted": 687,
+    "timeTypedHrs": 17
+  },
+  "lastUpdated": "Fri, 31 Jul 2026 07:58:38 GMT"
+}

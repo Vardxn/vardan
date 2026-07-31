@@ -14,5 +14,12 @@ export interface ProfileStats {
     online: boolean;
     statusCode: number;
   };
+  monkeytype: {
+    wpm: number;
+    highestWpm: number;
+    accuracy: number;
+    testsCompleted: number;
+    timeTypedHrs: number;
+  };
   lastUpdated: string;
 }

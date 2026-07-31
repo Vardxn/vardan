@@ -1,8 +1,9 @@
 <div align="center">
-  <h1>Hi, I'm Vardan 👋</h1>
-  <h3>Backend Engineer • AI Applications • Cloud Native</h3>
-  <p>Building scalable, cloud-native software and AI-integrated platforms.</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Vardan&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Backend%20Engineer%20%E2%80%A2%20AI%20Applications%20%E2%80%A2%20Cloud%20Native&descAlignY=55&descAlign=50" alt="Hero Banner" width="100%"/>
+</div>
 
+<div align="center">
+  <p>Building scalable, cloud-native software and AI-integrated platforms.</p>
   <p>
     <a href="{{portfolioUrl}}">
       <img src="https://img.shields.io/badge/Portfolio-Live-00C853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
@@ -15,39 +16,50 @@
 
 ---
 
-### 🛠 Tech Stack
+### 🛠 Tech Stack & Engineering Focus
 
 ```text
-Languages : TypeScript, JavaScript, C++, SQL, HTML/CSS
+Languages : TypeScript, JavaScript, Python, C++, SQL
 Frontend  : React.js, Next.js, Tailwind CSS
 Backend   : Node.js, Express.js, RESTful APIs, Microservices
 Database  : MongoDB, PostgreSQL, Redis
-Cloud/Dev : Docker, AWS, Git, CI/CD Pipelines
-AI & ML   : Prompt Engineering, LLM APIs, OCR Integration
-
+Cloud/Dev : Docker, AWS, GitHub Actions, CI/CD Pipelines
+AI & ML   : Prompt Engineering, RAG Architectures, LLM Integration
 ```
 
 ---
 
-### 📊 Engineering Analytics
+### 📊 GitHub Analytics
 
-| Metric | Value |
-| --- | --- |
-| **Total Repos Starred Earned** | `{{github.stars}} ⭐` |
-| **Contributions This Year** | `{{github.commitsThisYear}} commits` |
-| **Merged Pull Requests** | `{{github.prsMerged}} PRs` |
-| **Weekly Coding Time** | `{{wakatime.weeklyHours}}` |
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user={{username}}&theme=dark&hide_border=true&stroke=0000&background=0D1117&ring=E1BC29&fire=E1BC29&currStreakNum=E1BC29" alt="GitHub Streak" />
+</div>
 
-#### **Top Languages (Last 7 Days)**
+<br/>
 
-{{#each wakatime.topLanguages}}
-
-* **{{name}}**: `{{percent}}%`
-{{/each}}
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username={{username}}&theme=react-dark&hide_border=true&bg_color=0D1117&color=E1BC29&line=E1BC29&point=FFFFFF" alt="Activity Graph" width="100%" />
+</div>
 
 ---
 
 ### 🐍 Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg">
+    <img alt="github contribution grid snake animation" src="assets/github-snake.svg">
+  </picture>
+</div>
+
+---
+
+### ⌨️ Typing Statistics
+
+<div align="center">
+  <img src="assets/monkeytype.svg" alt="Monkeytype Stats" />
+</div>
 
 ---
 
@@ -56,7 +68,6 @@ AI & ML   : Prompt Engineering, LLM APIs, OCR Integration
 Rather than relying on a single assistant, I leverage multiple models tailored to design, refactoring, and generation tasks:
 
 {{#each aiTools}}
-
 * **{{name}}** — `{{usage}}`
 {{/each}}
 
@@ -70,7 +81,6 @@ Rather than relying on a single assistant, I leverage multiple models tailored t
 [{{progressBar progress}}] {{progress}}%
 
 {{/each}}
-
 ```
 
 ---
@@ -82,3 +92,8 @@ Rather than relying on a single assistant, I leverage multiple models tailored t
 | **Portfolio Frontend** | {{#if portfolioStatus.online}}🟢 Operational (HTTP {{portfolioStatus.statusCode}}){{else}}🔴 Offline{{/if}} | `{{portfolioUrl}}` |
 | **GitHub Automated Cron** | 🟢 Active | `08:00 UTC Daily` |
 
+<br/>
+<div align="center">
+  <p><i>"Code is read much more often than it is written."</i></p>
+  <sub>Last updated automatically: {{lastUpdated}}</sub>
+</div>

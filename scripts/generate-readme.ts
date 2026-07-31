@@ -1,7 +1,8 @@
 import fs from "fs";
 import path from "path";
 import handlebars from "handlebars";
-import { fetchGitHubStats, fetchWakaTimeStats, checkPortfolioStatus } from "./fetch-stats";
+import { fetchGitHubStats, fetchWakaTimeStats, checkPortfolioStatus, fetchMonkeytypeStats } from "./fetch-stats";
+import { generateMonkeytypeSvg } from "./generate-monkeytype";
 import config from "../config/config.json";
 
 // Handlebars helper to generate clean ASCII progress bars
@@ -14,16 +15,21 @@ handlebars.registerHelper("progressBar", (progress: number) => {
 
 async function main() {
   console.log("Fetching metrics...");
-  const [github, wakatime, portfolioStatus] = await Promise.all([
+  const [github, wakatime, portfolioStatus, monkeytype] = await Promise.all([
     fetchGitHubStats(),
     fetchWakaTimeStats(),
     checkPortfolioStatus(),
+    fetchMonkeytypeStats(),
   ]);
+
+  console.log("Generating Monkeytype SVG...");
+  generateMonkeytypeSvg(monkeytype);
 
   const statsData = {
     github,
     wakatime,
     portfolioStatus,
+    monkeytype,
     lastUpdated: new Date().toUTCString(),
   };
 
